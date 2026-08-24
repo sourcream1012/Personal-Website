@@ -1,52 +1,109 @@
-body{
+* {
+    box-sizing: border-box;
+}
+
+body {
     background-color: rgb(197, 197, 197);
     margin: 0;
     padding-top: 80px;
 }
 
-.content{
+.content {
     display: flex;
-
     flex-direction: column;
-    justify-content: center;
     align-items: center;
 
     min-height: calc(100vh - 80px);
 
-    gap: 20px;
-
-    transform: translateY(-75px);
+    padding: 30px 20px 60px;
 }
 
-.favorite_junk-header{
+.favorite_junk-header {
     text-align: center;
     font-family: Fixedsys, monospace;
     font-size: 30px;
 
-    transform: translateY(35px);
+    margin-bottom: 50px;
 }
 
-.favorite_videogames-content{
-    font-family: Fixedsys, monospace;
-    font-size: 24px;
-
-    width: 50%;
-    transform: translateY(50px) translateX(-40%);
+.favorite_junk-header h1 {
+    color: rgb(201, 68, 68);
+    margin: 0;
 }
 
-.videogame-imgs{
+.favorites-layout {
+    display: grid;
+
+    /* Lists on left, images on right */
+    grid-template-columns: minmax(0, 1fr) minmax(400px, 1fr);
+
+    gap: 60px;
+
+    /*
+        90vw makes the left edge roughly match
+        your second screenshot.
+    */
+    width: 90vw;
+    max-width: 1550px;
+
+    align-items: start;
+}
+
+.favorites-lists {
     display: flex;
-    justify-content: center;
-    align-items: center;
+    flex-direction: column;
 
-    gap: 20px;
+    gap: 50px;
+
+    min-width: 0;
 }
-.favorite_moviesshows-content{
-    font-family: Fixedsys, monospace;
-    font-size: 24px;
 
-    width: 50%;
-    transform: translateY(-600px) translateX(-40%);
+.favorite_videogames-content,
+.favorite_moviesshows-content {
+    font-family: Fixedsys, monospace;
+    font-size: 20px;
+
+    width: 100%;
+}
+
+.favorite_videogames-content h2,
+.favorite_moviesshows-content h2 {
+    color: rgb(201, 68, 68);
+
+    font-size: 30px;
+
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.favorite_videogames-content ul,
+.favorite_moviesshows-content ul {
+    margin: 0;
+    padding-left: 35px;
+}
+
+.favorites-images {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+
+    align-items: start;
+    justify-items: center;
+
+    width: 100%;
+}
+
+.favorites-images img {
+    display: block;
+
+    width: 100%;
+    max-width: 300px;
+
+    height: auto;
+
+    border-radius: 8px;
 }
 
 .navbar{
@@ -95,4 +152,77 @@ body{
 
 .nav-buttons a:hover {
     background-color: #4d946e;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding-top: 140px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px 10px;
+    }
+
+    .navbarname {
+        font-size: 22px;
+    }
+
+    .nav-buttons {
+        gap: 6px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-buttons a {
+        font-size: 14px;
+        padding: 8px 9px;
+    }
+
+    .content {
+        min-height: calc(100vh - 140px);
+        padding: 20px;
+    }
+
+    .favorite_junk-header {
+        font-size: 22px;
+    }
+
+    .favorites-layout {
+        grid-template-columns: minmax(0, 1fr) 110px;
+        gap: 12px;
+    }
+
+    .favorites-lists {
+        gap: 30px;
+    }
+
+    .favorite_videogames-content,
+    .favorite_moviesshows-content {
+        font-size: 14px;
+    }
+
+    .favorite_videogames-content h2,
+    .favorite_moviesshows-content h2 {
+        font-size: 19px;
+    }
+
+    .favorite_videogames-content ul,
+    .favorite_moviesshows-content ul {
+        padding-left: 20px;
+    }
+
+    .favorites-images {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .favorites-images img {
+        width: 100%;
+        max-width: 110px;
+        height: auto;
+
+        border-radius: 8px;
+    }
 }

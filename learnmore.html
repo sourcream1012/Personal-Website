@@ -3,69 +3,113 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
         <title>Learn More</title>
+
         <link rel="stylesheet" href="css/learnmore.css">
     </head>
+
     <body>
+
+        <!-- NAVBAR -->
         <nav class="navbar">
+
             <div class="navbarname">
                 Caleb-Dev
             </div>
 
             <div class="nav-buttons">
-                <a href="index.html" class="nav-button">Home</a>
-                <a href="projects.html" class="nav-button">Projects</a>
-                <a href="about.html" class="nav-button">About</a>
-                <a href="socials.html" class="nav-button">Socials</a>
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html">About</a>
+                <a href="socials.html">Socials</a>
             </div>
+
         </nav>
 
-        <div class="content">
-            <div class="favorite_junk-header">
-                <h1 style="color: rgb(201, 68, 68);">My Favorite Junk</h1>
-            </div>
 
-            <div class="favorite_videogames-content">
-               <div class="favorite_videogames-header">
-                    <h2 style="color: rgb(201, 68, 68);">Favorite Videogames</h2>
+        <!-- MAIN CONTENT -->
+        <main class="content">
+
+            <!-- PAGE HEADER -->
+            <header class="favorite_junk-header">
+                <h1>My Favorite Junk</h1>
+            </header>
+
+
+            <!-- FAVORITES SECTION -->
+            <div class="favorites-layout">
+
+
+                <!-- LEFT COLUMN: LISTS -->
+                <div class="favorites-lists">
+
+
+                    <!-- VIDEOGAMES -->
+                    <section class="favorite_videogames-content">
+
+                        <h2>Favorite Videogames</h2>
+
+                        <ul>
+                            <li>Satisfactory</li>
+                            <li>Pretty much all the Fallout games</li>
+                            <li>
+                                Legend of Zelda: Breath of the Wild
+                                & Tears of the Kingdom
+                            </li>
+                            <li>Minecraft</li>
+                        </ul>
+
+                    </section>
+
+
+                    <!-- MOVIES / TV -->
+                    <section class="favorite_moviesshows-content">
+
+                        <h2>Favorite Movies & TV Shows</h2>
+
+                        <ul>
+                            <li>Star Wars prequels</li>
+                            <li>Attack on Titan</li>
+                            <li>One Piece</li>
+                            <li>JoJo's Bizarre Adventure</li>
+                            <li>X-Men movies</li>
+                            <li>Mr Robot</li>
+                        </ul>
+
+                    </section>
+
                 </div>
 
-                <div class="favorite_videogames-list">
-                    <ul>
-                        <li>Satisfactory</li>
-                        <li>Pretty much all the Fallout games</li>
-                        <li>Legend of Zelda: Breath of the Wild & Tears of the Kingdom</li>
-                        <li>Minecraft</li>
-                    </ul>
+
+                <!-- RIGHT COLUMN: IMAGES -->
+                <div class="favorites-images">
+
+                    <img
+                        src="images/zelda-totk.webp"
+                        alt="The Legend of Zelda: Tears of the Kingdom"
+                    >
+
+                    <img
+                        src="images/satisfactory.webp"
+                        alt="Satisfactory"
+                    >
+
+                    <img
+                        src="images/attack-on-titan.webp"
+                        alt="Attack on Titan"
+                    >
+
+                    <img
+                        src="images/starwars.webp"
+                        alt="Star Wars"
+                    >
+
                 </div>
+
             </div>
 
-            <div class="videogame-imgs">
-                <img src ="images/zelda-totk.webp" alt="zelda-totk" class="videogame-img" width="300px" height="auto" style="transform: translateY(-200px) translateX(120%);">
-                <img src ="images/satisfactory.webp" alt="satisfactory" class="videogame-img" width="300" height="auto" style="transform: translateY(-100px) translateX(150%);">
-            </div>
+        </main>
 
-            <div class="moviesshows-imgs">
-                <img src ="images/attack-on-titan.webp" alt="attack-on-titan" class="moviesshows-img" width="300px" height="auto" style="transform: translateY(-200px) translateX(120%);">
-                <img src ="images/starwars.webp" alt="starwars" class="moviesshows-img" width="300" height="auto" style="transform: translateY(-100px) translateX(150%);">
-            </div>
-
-            <div class="favorite_moviesshows-content">
-                <div class="favorite_movies&tvshows-header">
-                    <h2 style="color: rgb(201, 68, 68);">Favorite Movies & TV Shows</h2>
-                </div>
-
-                <div class="favorite_movies&tvshows-list">
-                    <ul>
-                        <li>Star Wars prequals</li>
-                        <li>Attack on Titan</li>
-                        <li>One Piece</li>
-                        <li>JoJo's Bizarre Adventure</li>
-                        <li>X-Men movies</li>
-                        <li>Mr Robot</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
     </body>
 </html>
